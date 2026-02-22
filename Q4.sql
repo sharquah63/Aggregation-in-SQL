@@ -1,0 +1,21 @@
+USE world;
+SELECT Continent, AVG(GNP) AS AvgGNP
+FROM country
+GROUP BY Continent;
+SELECT Continent, AVG(GNP) AS AvgGNP
+FROM country
+GROUP BY Continent
+ORDER BY AvgGNP DESC
+LIMIT 5;
+SELECT Continent, ROUND(AVG(GNP), 2) AS AvgGNP
+FROM country
+GROUP BY Continent
+ORDER BY AvgGNP DESC
+LIMIT 5;
+USE world;
+
+SELECT Continent, ROUND(AVG(GNP), 2) AS AvgGNP
+FROM country
+GROUP BY Continent
+ORDER BY AvgGNP DESC
+LIMIT 5;
